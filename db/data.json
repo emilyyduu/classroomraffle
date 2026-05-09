@@ -1,0 +1,42 @@
+{
+  "classes": {
+    "Class 1": {
+      "students": [
+        {
+          "id": "1778279173404",
+          "name": "emily",
+          "tickets": 1
+        }
+      ]
+    },
+    "Class 2": {
+      "students": []
+    }
+  },
+  "history": [
+    {
+      "id": "1778279197429",
+      "date": "2026-05-08T22:26:37.429Z",
+      "class": "Class 1",
+      "winner": "emily",
+      "prize": "Prize",
+      "totalTickets": 1
+    },
+    {
+      "id": "1778279188811",
+      "date": "2026-05-08T22:26:28.811Z",
+      "class": "Class 1",
+      "winner": "emily",
+      "prize": "Lolly",
+      "totalTickets": 1
+    },
+    {
+      "id": "1778279184211",
+      "date": "2026-05-08T22:26:24.211Z",
+      "class": "Class 1",
+      "winner": "emily",
+      "prize": "Lolly",
+      "totalTickets": 1
+    }
+  ]
+}
